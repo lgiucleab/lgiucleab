@@ -7,8 +7,8 @@ I want to become a Full Stack Developer
 I've been practicing coding for 4 years now and I'm just about to enter University.
 
 * 🌍  I'm based in Valencia, Spain
-* 🖥️  See my portfolio [here](http://github.com/MickeyJunior)
-* 🚀  I'm currently working on [My portfolio](http://github.com/MickeyJunior)
+* 🖥️  See my portfolio [here](https://github.com/lgiucleab)
+* 🚀  I'm currently working on [My portfolio](https://github.com/lgiucleab)
 * 🧠  I'm currently learning Javascript and Python.
 * 👥  I'm looking to collaborate on Interesting projects.
 
@@ -35,8 +35,8 @@ I've been practicing coding for 4 years now and I'm just about to enter Universi
 
 <b>My GitHub Stats</b>
 
-<a href="http://www.github.com/MickeyJunior"><img src="https://github-readme-stats.vercel.app/api?username=MickeyJunior&show_icons=true&hide=&count_private=true&title_color=ffffff&text_color=ffffff&icon_color=ec4899&bg_color=1c1917&hide_border=true&show_icons=true" alt="MickeyJunior's GitHub stats" /></a>
+<a href="https://github.com/lgiucleab"><img src="https://github-readme-stats.vercel.app/api?username=MickeyJunior&show_icons=true&hide=&count_private=true&title_color=ffffff&text_color=ffffff&icon_color=ec4899&bg_color=1c1917&hide_border=true&show_icons=true" alt="MickeyJunior's GitHub stats" /></a>
 
-<a href="http://www.github.com/MickeyJunior"><img src="https://github-readme-streak-stats.herokuapp.com/?user=MickeyJunior&stroke=ffffff&background=1c1917&ring=ffffff&fire=ffffff&currStreakNum=ffffff&currStreakLabel=ffffff&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a>
+<a href="https://github.com/lgiucleab"><img src="https://github-readme-streak-stats.herokuapp.com/?user=MickeyJunior&stroke=ffffff&background=1c1917&ring=ffffff&fire=ffffff&currStreakNum=ffffff&currStreakLabel=ffffff&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a>
 
-<a href="https://github.com/MickeyJunior" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MickeyJunior&langs_count=10&title_color=ffffff&text_color=ffffff&icon_color=ec4899&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
+<a href="https://github.com/lgiucleab" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MickeyJunior&langs_count=10&title_color=ffffff&text_color=ffffff&icon_color=ec4899&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
