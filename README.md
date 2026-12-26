@@ -12,7 +12,7 @@
   <a href="https://www.linkedin.com/in/lucas-giuclea-balan-962a44339"><img src="assets/link-linkedin.svg" width="104" alt="LinkedIn"></a>
   <a href="https://x.com/MickeyJuniorDev"><img src="assets/link-x.svg" width="56" alt="X"></a>
   <a href="mailto:lucgiubal@gmail.com"><img src="assets/link-email.svg" width="82" alt="Email"></a>
-  <a href="https://drive.google.com/file/d/1QXoVBRiviTTPAjPQGIZTySaFqtTB7PXM/view?usp=sharing"><img src="assets/link-resume.svg" width="98" alt="CV"></a>
+  <a href="https://drive.google.com/file/d/1QXoVBRiviTTPAjPQGIZTySaFqtTB7PXM/view?usp=sharing"><img src="assets/link-cv.svg" width="64" alt="CV"></a>
 </p>
 
 <p align="center">
